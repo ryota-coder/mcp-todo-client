@@ -2,6 +2,8 @@
 
 外部API（[JSONPlaceholder](https://jsonplaceholder.typicode.com)）から Todo を1件取得する MCP Server の MVP。
 
+GitHub リポジトリ: https://github.com/ryota-coder/mcp-todo-client
+
 ## Project 6 の目的
 
 MCP Tool から Python 経由で外部 Web API を呼び出し、その結果を Claude Code に返す流れを最小構成で体験すること。
